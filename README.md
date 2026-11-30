@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./Logo.png" alt="Stiknex Logo" width="96" />
+
 # Stiknex
 
 **An all-in-one, offline-first browser workspace for notes, whiteboarding, typing practice, and daily utilities — completely free with no sign-up required.**
@@ -10,6 +12,10 @@
 
 👉 **[Launch Stiknex Workspace](https://stiknex.site)**
 
+<br />
+
+<img src="./Screenshot%202026-11-28%20224944.png" alt="Stiknex Workspace Preview" width="100%" />
+
 </div>
 
 ---
@@ -18,7 +24,7 @@
 
 Most productivity tools force you through sign-up walls, slow cloud loads, or multiple cluttered browser tabs just to complete simple daily tasks. **Stiknex** brings essential workspace utilities together in one fast, distraction-free web app that loads in milliseconds and works smoothly even without an active internet connection.
 
-> **Note:** This repository serves as the official public documentation, release hub, and community feedback tracker for [Stiknex](https://stiknex.site).
+> **Note:** This repository serves as the official public overview, visual showcase, and community feedback tracker for [Stiknex](https://stiknex.site).
 
 ---
 
@@ -34,13 +40,38 @@ Most productivity tools force you through sign-up walls, slow cloud loads, or mu
 
 ---
 
+## Workspace Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225103.png" alt="Stiknex Feature 1" width="100%" /></td>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225200.png" alt="Stiknex Feature 2" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225233.png" alt="Stiknex Feature 3" width="100%" /></td>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225302.png" alt="Stiknex Feature 4" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225324.png" alt="Stiknex Feature 5" width="100%" /></td>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225338.png" alt="Stiknex Feature 6" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225351.png" alt="Stiknex Feature 7" width="100%" /></td>
+    <td align="center"><img src="./Screenshot%202026-11-28%20225402.png" alt="Stiknex Feature 8" width="100%" /></td>
+  </tr>
+</table>
+
+---
+
 ## Why Stiknex?
 
 * **Zero Friction:** No account creation, login, or paywalls—open the URL and start working immediately.
 * **Local-First & Offline Capable:** Your workspace data is stored locally in your browser so everything loads instantly and persists across refreshes even offline.
 * **Privacy-Focused:** Your notes and sketches stay on your device without mandatory cloud tracking.
 * **Lightweight & Responsive:** Clean, minimalist interface optimized for desktop and mobile browsers.
+
 ---
+
 ## Feedback, Bugs & Feature Requests
 
 Have an idea for a new micro-tool or found a UI issue? Feel free to contribute by opening an issue in this repository:
